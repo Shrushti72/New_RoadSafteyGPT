@@ -1,0 +1,51 @@
+[
+  {
+    "name": "NH curve wet",
+    "inputs": {
+      "road_type": "NH",
+      "issue": "run-off-road at curves",
+      "environment": "wet"
+    },
+    "expect": [
+      "INT-002",
+      "INT-001"
+    ]
+  },
+  {
+    "name": "Urban school",
+    "inputs": {
+      "road_type": "Urban",
+      "issue": "pedestrian conflicts near school",
+      "environment": "daytime"
+    },
+    "expect": [
+      "INT-003",
+      "INT-004",
+      "INT-011"
+    ]
+  },
+  {
+    "name": "Signal right-turn conflicts at night",
+    "inputs": {
+      "road_type": "Urban Arterial",
+      "issue": "angle collisions at signal",
+      "environment": "night"
+    },
+    "expect": [
+      "INT-012",
+      "INT-006"
+    ]
+  },
+  {
+    "name": "NH through settlement",
+    "inputs": {
+      "road_type": "NH in town",
+      "issue": "overspeeding & side impacts",
+      "environment": "mixed"
+    },
+    "expect": [
+      "INT-007",
+      "INT-014"
+    ]
+  }
+]
